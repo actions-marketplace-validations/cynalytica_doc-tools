@@ -1,13 +1,13 @@
 module github.com/cynalytica/doc-tools
 
-go 1.18
+go 1.22
 
 require (
 	github.com/abhinav/goldmark-toc v0.2.1
 	github.com/adrg/frontmatter v0.2.0
 	github.com/sirupsen/logrus v1.9.0
 	github.com/urfave/cli/v2 v2.23.7
-	github.com/yuin/goldmark v1.5.3
+	github.com/yuin/goldmark v1.8.5
 )
 
 require (
